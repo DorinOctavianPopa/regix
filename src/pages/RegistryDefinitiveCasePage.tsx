@@ -62,7 +62,7 @@ const RegistryDefinitiveCasePage: React.FC = () => {
 
   const [startDate, setStartDate] = useState('');
   const [endDate, setEndDate] = useState('');
-  const [selectedObjectTypes] = useState<number[]>([3777]);
+  const [selectedObjectTypes] = useState<number[]>([3777 , 3905 , 4826]);
   const [currentPage, setCurrentPage] = useState(1);
   const pageSize = DEFAULT_PAGE_SIZE;
 
